@@ -1,0 +1,48 @@
+digraph ArchitectureDiagram {
+	bgcolor=white rankdir=TB
+	subgraph cluster_data {
+		color="#f5f9ff" label="Data & Analytics" style=filled
+		RDB [label="Relational DB (OLTP)
+(Postgres / Aurora / Cloud SQL)"]
+		OBJ [label="Object Storage
+(S3 / Blob)"]
+		LAKE [label="Data Lake (Parquet on S3)"]
+		DWH [label="Data Warehouse
+(Snowflake / BigQuery / Redshift)"]
+		CACHE [label="In-memory Cache (Redis)"]
+		EB [label="Event Bus (Kafka / PubSub)"]
+	}
+	subgraph cluster_ai {
+		color="#fff7f0" label="Advanced Tech & Insights" style=filled
+		ML [label="ML Models: Credit Risk / Fraud"]
+		ETL [label="ETL / DataOps Pipelines"]
+		IOT [label="IoT / POS Telemetry (optional)"]
+	}
+	subgraph cluster_ops {
+		color="#fff5f9" label="Operations & Observability" style=filled
+		MON [label="Monitoring & Observability
+(Prometheus / ELK / Tracing)"]
+		AUDIT [label="Audit Logs & Immutable Ledger"]
+		DR [label="DR Site / Backups"]
+	}
+	API -> LO [label=serves]
+	API -> CP [label=serves]
+	API -> BO [label=orchestrates]
+	API -> PAY [label="integrates via secure APIs"]
+	PAY -> RDB [label="process payments"]
+	API -> EB [label="event publish/subscribe"]
+	EB -> ETL [label=feeds]
+	ETL -> LAKE [label="writes to"]
+	LAKE -> DWH [label="curates & transforms"]
+	DWH -> BI [label="reports to"]
+	BI [label="BI Dashboards & Reports"]
+	EB -> ML [label=ingest]
+	ML -> API [label="risk scores"]
+	RDB -> API [label="transactional store"]
+	OBJ -> API [label="stores documents/scans"]
+	IOT -> EB [label="telemetry ingest"]
+	MON -> API [label=observes]
+	AUDIT -> LAKE [label="immutable logs"]
+	DR -> LAKE [label=backup]
+	CACHE -> API [label="fast lookups"]
+}
