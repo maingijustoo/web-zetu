@@ -51,84 +51,160 @@
         </div> -->
 
         <header
-            class="lg:tw-px-4 tw-max-w-[100vw] tw-max-w-lg:tw-mr-auto max-lg:tw-top-0 tw-fixed tw-top-4 lg:tw-left-1/2 lg:tw--translate-x-1/2 tw-z-20 tw-flex tw-h-[60px] tw-w-full 
-                    tw-text-gray-700 tw-bg-white dark:tw-text-gray-200 dark:tw-bg-[#17181b] tw-px-[3%] tw-rounded-md lg:tw-max-w-5xl tw-shadow-md dark:tw-shadow-gray-700
-                    lg:tw-justify-around lg:!tw-backdrop-blur-lg lg:tw-opacity-[0.99]"
-        >
-            <a class="tw-flex tw-p-[4px] tw-gap-2 tw-place-items-center" href="#">
-               
-
-                <div class="tw-h-[30px] tw-max-w-[100px]">
-                    <img
-                        src="./assets/logo/webzetu-logo.svg"
-                        alt="logo"
-                        class="tw-object-contain tw-h-full tw-w-full dark:tw-invert"
-                    />
-                </div>
-                <span class="tw-uppercase tw-text-base tw-font-medium"></span>
-            </a>
-            <div
-                class="collapsible-header animated-collapse max-lg:tw-shadow-md"
-                id="collapsed-header-items"
-            >
-                <nav
-  class="tw-relative tw-flex tw-h-full max-lg:tw-h-max tw-w-max tw-gap-5 tw-text-base max-lg:tw-mt-[30px] max-lg:tw-flex-col 
-  max-lg:tw-gap-5 lg:tw-mx-auto tw-place-items-center"
+  class="lg:tw-px-4 tw-max-w-[100vw] tw-max-w-lg:tw-mr-auto max-lg:tw-top-0 tw-fixed tw-top-4 lg:tw-left-1/2 lg:tw--translate-x-1/2 
+  tw-z-20 tw-flex tw-h-[60px] tw-w-full tw-text-gray-700 tw-bg-white dark:tw-text-gray-200 dark:tw-bg-[#17181b] 
+  tw-px-[3%] tw-rounded-md lg:tw-max-w-5xl tw-shadow-md dark:tw-shadow-gray-700 lg:tw-justify-around 
+  lg:!tw-backdrop-blur-lg lg:tw-opacity-[0.99]"
 >
-  <a class="header-links js-scroll" href="#api">API</a>
-  <a class="header-links js-scroll" href="#blog">Blog</a>
-  <a class="header-links js-scroll" href="#solutions">Solutions</a>
-
-  <!-- Dropdown -->
-  <div class="tw-relative tw-flex tw-flex-col tw-place-items-center">
-    <div
-      id="nav-dropdown-toggle-0"
-      class="max-lg:tw-max-w-fit tw-flex header-links tw-gap-1 tw-place-items-center"
-    >
-      <span>Features</span>
-      <i class="tw-text-sm bi bi-chevron-down"></i>
+  <!-- Logo -->
+  <a class="tw-flex tw-p-[4px] tw-gap-2 tw-place-items-center" href="#">
+    <div class="tw-h-[30px] tw-max-w-[100px]">
+      <img
+        src="./assets/logo/webzetu-logo.svg"
+        alt="logo"
+        class="tw-object-contain tw-h-full tw-w-full dark:tw-invert"
+      />
     </div>
+    <span class="tw-uppercase tw-text-base tw-font-medium"></span>
+  </a>
 
+  <!-- Collapsible Header -->
+  <div
+    class="collapsible-header animated-collapse max-lg:tw-shadow-md"
+    id="collapsed-header-items"
+  >
+    <!-- Navigation -->
     <nav
-      id="nav-dropdown-list-0"
-      data-open="false"
-      class="tw-scale-0 tw-opacity-0 lg:tw-fixed tw-flex lg:tw-top-[80px] lg:tw-left-1/2 lg:tw--translate-x-1/2 
-      tw-w-[90%] tw-rounded-lg max-lg:tw-h-0 max-lg:tw-w-0 lg:tw-h-[450px] tw-overflow-hidden
-      tw-bg-white dark:tw-bg-[#17181B] tw-duration-300 tw-transition-opacity tw-transition-height tw-shadow-lg tw-p-4"
+      class="tw-relative tw-flex tw-h-full max-lg:tw-h-max tw-w-max tw-gap-5 tw-text-base max-lg:tw-mt-[30px] 
+      max-lg:tw-flex-col max-lg:tw-gap-5 lg:tw-mx-auto tw-place-items-center"
     >
-      <!-- your dropdown content remains unchanged -->
-    </nav>
-  </div>
+      <a class="header-links js-scroll" href="#api">API</a>
+      <a class="header-links js-scroll" href="#blog">Blog</a>
+      <a class="header-links js-scroll" href="#solutions">Solutions</a>
 
-  <a class="header-links js-scroll" href="#pricing">Pricing</a>
+      <!-- Dropdown -->
+      <div class="tw-relative tw-flex tw-flex-col tw-place-items-center">
+        <div
+          id="nav-dropdown-toggle-0"
+          class="max-lg:tw-max-w-fit tw-flex header-links tw-gap-1 tw-place-items-center"
+        >
+          <span>Features</span>
+          <i class="tw-text-sm bi bi-chevron-down"></i>
+        </div>
+
+        <nav
+  id="nav-dropdown-list-0"
+  data-open="false"
+  class="tw-origin-top tw-scale-y-0 tw-opacity-0 lg:tw-fixed tw-flex lg:tw-top-[80px] lg:tw-left-1/2 lg:tw--translate-x-1/2 
+  tw-w-[90%] tw-rounded-lg max-lg:tw-h-0 max-lg:tw-w-0 lg:tw-h-[450px] tw-overflow-hidden
+  tw-bg-white dark:tw-bg-[#17181B] tw-duration-300 tw-ease-out tw-transform tw-transition-all tw-shadow-lg tw-p-4"
+>
+
+  <div class="tw-grid max-xl:tw-flex max-xl:tw-flex-col tw-justify-around tw-grid-cols-2 tw-w-full">
+    <a class="header-links tw-flex tw-text-left tw-gap-4 !tw-p-4" href="#">
+      <div class="tw-font-semibold tw-text-3xl">
+        <i class="bi bi-list-columns-reverse"></i>
+      </div>
+      <div class="tw-flex tw-flex-col tw-gap-2">
+        <div class="tw-text-lg tw-text-black dark:tw-text-white tw-font-medium">Prompt library</div>
+        <p>Comes packed with pre-made prompt templates</p>
+      </div>
+    </a>
+
+    <a class="header-links tw-flex tw-text-left tw-gap-4 !tw-p-4" href="#">
+      <div class="tw-font-semibold tw-text-3xl">
+        <i class="bi bi-grid-1x2-fill"></i>
+      </div>
+      <div class="tw-flex tw-flex-col tw-gap-2">
+        <div class="tw-text-lg tw-text-black dark:tw-text-white tw-font-medium">Unified Interface</div>
+        <p>Test multiple AI models in one interface</p>
+      </div>
+    </a>
+
+    <a class="header-links tw-flex tw-text-left tw-gap-4 !tw-p-4" href="#">
+      <div class="tw-font-semibold tw-text-3xl">
+        <i class="bi bi-globe"></i>
+      </div>
+      <div class="tw-flex tw-flex-col tw-gap-2">
+        <div class="tw-text-lg tw-text-black dark:tw-text-white tw-font-medium">Realtime web search</div>
+        <p>Search the internet in realtime</p>
+      </div>
+    </a>
+
+    <a class="header-links tw-flex tw-text-left tw-gap-4 !tw-p-4" href="#">
+      <div class="tw-font-semibold tw-text-3xl">
+        <i class="bi bi-image-fill"></i>
+      </div>
+      <div class="tw-flex tw-flex-col tw-gap-2">
+        <div class="tw-text-lg tw-text-black dark:tw-text-white tw-font-medium">Image generation</div>
+        <p>Generate images from prompts</p>
+      </div>
+    </a>
+
+    <a class="header-links tw-flex tw-text-left tw-gap-4 !tw-p-4" href="#">
+      <div class="tw-font-semibold tw-text-3xl">
+        <i class="bi bi-calendar-range"></i>
+      </div>
+      <div class="tw-flex tw-flex-col tw-gap-2">
+        <div class="tw-text-lg tw-text-black dark:tw-text-white tw-font-medium">History</div>
+        <p>Continue from where you left off</p>
+      </div>
+    </a>
+
+    <a class="header-links tw-flex tw-text-left tw-gap-4 !tw-p-4" href="#">
+      <div class="tw-font-semibold tw-text-3xl">
+        <i class="bi bi-translate"></i>
+      </div>
+      <div class="tw-flex tw-flex-col tw-gap-2">
+        <div class="tw-text-lg tw-text-black dark:tw-text-white tw-font-medium">Multilingual</div>
+        <p>Converse in multiple languages</p>
+      </div>
+    </a>
+  </div>
 </nav>
 
-                <div
-                    class="lg:tw-mx-4 tw-flex tw-place-items-center tw-gap-[20px] tw-text-base max-md:tw-w-full 
-                            max-md:tw-flex-col max-md:tw-place-content-center"
-                >
-                    <button type="button" onclick="toggleMode()" class="header-links tw-text-gray-600 dark:tw-text-gray-300" title="toggle-theme" 
-                            id="theme-toggle"> 
-                        <i class="bi bi-sun" id="toggle-mode-icon"></i>
-                    </button>
-                    <a
-                        href="#"
-                        aria-label="Try Pixa Playground"
-                        class="btn tw-flex tw-gap-3 tw-px-3 tw-py-2 tw-transition-transform 
-                                    tw-duration-[0.3s] hover:tw-translate-x-2"
-                    >
-                        <span>Try playground</span>
-                        <i class="bi bi-arrow-right"></i>
-                    </a>
-                </div>
-            </div>
-            <button
-                class="bi bi-list tw-absolute tw-right-3 tw-top-3 tw-z-50 tw-text-3xl tw-text-gray-500 lg:tw-hidden"
-                onclick="toggleHeader()"
-                aria-label="menu"
-                id="collapse-btn"
-            ></button>
-        </header>
+      </div>
+
+      <a class="header-links js-scroll" href="#pricing">Pricing</a>
+    </nav>
+
+    <!-- Right-side Buttons -->
+    <div
+      class="lg:tw-mx-4 tw-flex tw-place-items-center tw-gap-[20px] tw-text-base max-md:tw-w-full 
+      max-md:tw-flex-col max-md:tw-place-content-center"
+    >
+      <button
+        type="button"
+        onclick="toggleMode()"
+        class="header-links tw-text-gray-600 dark:tw-text-gray-300"
+        title="toggle-theme"
+        id="theme-toggle"
+      >
+        <i class="bi bi-sun" id="toggle-mode-icon"></i>
+      </button>
+
+      <a
+        href="#"
+        aria-label="Try Pixa Playground"
+        class="btn tw-flex tw-gap-3 tw-px-3 tw-py-2 tw-transition-transform tw-duration-[0.3s] hover:tw-translate-x-2"
+      >
+        <span>Try playground</span>
+        <i class="bi bi-arrow-right"></i>
+      </a>
+    </div>
+  </div>
+
+  <!-- Hamburger Button -->
+  <button
+    class="bi bi-list tw-absolute tw-right-3 tw-top-3 tw-z-50 tw-text-3xl tw-text-gray-500 lg:tw-hidden"
+    onclick="toggleHeader()"
+    aria-label="menu"
+    id="collapse-btn"
+  ></button>
+</header>
+
+
+
 
         <section id="api"
             class="hero-section tw-relative tw-mt-20 tw-flex tw-min-h-[100vh] tw-w-full tw-max-w-[100vw] tw-flex-col tw-overflow-hidden max-lg:tw-mt-[100px]"
@@ -1658,6 +1734,8 @@
             </div>
 
         </footer>
+
+        <!-- Smooth scroll script  -->
         <script>
 document.querySelectorAll('.js-scroll').forEach(link => {
   link.addEventListener('click', e => {
@@ -1668,6 +1746,56 @@ document.querySelectorAll('.js-scroll').forEach(link => {
   });
 });
 </script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  // -------------------
+  // MOBILE MENU TOGGLE
+  // -------------------
+  const menuButton = document.getElementById("collapse-btn");
+  const headerItems = document.getElementById("collapsed-header-items");
+
+  if (menuButton && headerItems) {
+    menuButton.addEventListener("click", () => {
+      headerItems.classList.toggle("tw-hidden");
+      headerItems.classList.toggle("tw-flex");
+    });
+  }
+
+  // -------------------
+  // FEATURES DROPDOWN
+  // -------------------
+  const dropdownToggle = document.getElementById("nav-dropdown-toggle-0");
+  const dropdownList = document.getElementById("nav-dropdown-list-0");
+
+  if (dropdownToggle && dropdownList) {
+    dropdownToggle.addEventListener("click", (e) => {
+      e.stopPropagation();
+      const isOpen = dropdownList.getAttribute("data-open") === "true";
+      dropdownList.setAttribute("data-open", !isOpen);
+
+      // Smooth dropdown animation using scale-y
+      if (isOpen) {
+        dropdownList.classList.remove("tw-scale-y-100", "tw-opacity-100");
+        dropdownList.classList.add("tw-scale-y-0", "tw-opacity-0");
+      } else {
+        dropdownList.classList.remove("tw-scale-y-0", "tw-opacity-0");
+        dropdownList.classList.add("tw-scale-y-100", "tw-opacity-100");
+      }
+    });
+
+    // Close dropdown when clicking outside
+    document.addEventListener("click", (e) => {
+      if (!dropdownList.contains(e.target) && !dropdownToggle.contains(e.target)) {
+        dropdownList.setAttribute("data-open", "false");
+        dropdownList.classList.remove("tw-scale-y-100", "tw-opacity-100");
+        dropdownList.classList.add("tw-scale-y-0", "tw-opacity-0");
+      }
+    });
+  }
+});
+</script>
+
+
 
     </body>
 
