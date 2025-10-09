@@ -3,10 +3,12 @@ module.exports = {
 	prefix: 'tw-',
 	important: false,
 	content: [
-		"**/*.{html, jsx, js}",
-		"**/*.js",
-		"**/*.html",
-	],
+  "./*.html",
+  "./pages/**/*.{html,js,jsx}",
+  "./components/**/*.{html,js,jsx}",
+  "./js/**/*.{html,js,jsx}",
+],
+
 	darkMode: 'class',
 	theme: {
 		extend: {
